@@ -34,6 +34,8 @@
 
 ### Settings
 #### General
+- Template repository
+    - [ ] `Template repository` にチェックを入れた（このリポジトリを、リポジトリのテンプレートとして登録する）
 - Default branch
     - [ ] デフォルトブランチを `develop` に変更した
 - Pull Requests
