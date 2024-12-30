@@ -12,7 +12,7 @@
 ## 開発メンバー
 | 名前 | 役割 | GitHub ユーザーID | 得意分野 | 参画期間 |
 | :---- | :----: | :---- | :---- | :----: |
-| 坂本 | PM, SM,<br> De, BE, SE | [sakataku1991](https://github.com/sakataku1991) | デザイン、フロント、<br>資料作成 | 2024/12 ~ |
+| 坂本 | PM, SM, De, BE, SE | [sakataku1991](https://github.com/sakataku1991) | デザイン、フロント、<br>資料作成 | 2024/12 ~ |
 
 
 ## これまでに設定したことのメモ
