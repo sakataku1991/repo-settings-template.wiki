@@ -54,7 +54,7 @@
 
 ##### Rules > Rulesets
 - [ ] 設定内容の詳細はこちら↓
-    - [GitHubのブランチのルールセットについて - Google スプレッドシート](https://docs.google.com/spreadsheets/d/18kb63AZt6BSi_wg1Ag5luPvemvhILDEfYN2MhMn5ReY/edit?usp=sharing)
+    - [GitHubのブランチのルールセットについて - Google スプレッドシート](#)
     - 参考記事: [うん。これで事故るならしょうがない。GitHub ルールセットでGitの操作ミスと無縁になる - Zenn](https://zenn.dev/kuritify/articles/github-rulesets)
 
 ##### Rules > Insights
