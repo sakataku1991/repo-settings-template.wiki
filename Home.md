@@ -19,10 +19,9 @@
 
 ### ブランチ
 - [ ] とりあえずブランチ戦略「[Gitflow](https://www.atlassian.com/ja/git/tutorials/comparing-workflows/gitflow-workflow)」に則り、以下3つのブランチを作成した
-
-1. `main` ブランチ（デフォルトの `master` ブランチを `main` ブランチに改名した）
-2. `develop` ブランチ（`main` ブランチから作成した）
-3. `release` ブランチ（`develop` ブランチから作成した）
+    1. `main` ブランチ（デフォルトの `master` ブランチを `main` ブランチに改名した）
+    2. `develop` ブランチ（`main` ブランチから作成した）
+    3. `release` ブランチ（`develop` ブランチから作成した）
 
 ### プロジェクト
 - [ ] 新しいプロジェクトを作成した
